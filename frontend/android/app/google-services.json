@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1040291745978",
+    "project_id": "projet-tutore-70342",
+    "storage_bucket": "projet-tutore-70342.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1040291745978:android:ab2dc98b1d93629e153283",
+        "android_client_info": {
+          "package_name": "com.example.safehaven"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzDrjl7Rnt-hXf7Ng9lqLL2IOCwxcT0SA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
